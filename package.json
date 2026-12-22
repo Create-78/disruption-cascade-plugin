@@ -18,13 +18,13 @@
     "investment-thesis",
     "strategy"
   ],
-  "author": "willmcdermott-crowe",
+  "author": "Create-78",
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/willmcdermott-crowe/disruption-cascade-plugin.git"
+    "url": "https://github.com/Create-78/disruption-cascade-plugin.git"
   },
-  "homepage": "https://github.com/willmcdermott-crowe/disruption-cascade-plugin#readme",
+  "homepage": "https://github.com/Create-78/disruption-cascade-plugin#readme",
   "engines": {
     "node": ">=14"
   }
