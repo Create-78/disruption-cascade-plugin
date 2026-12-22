@@ -1,6 +1,6 @@
 {
   "name": "disruption-cascade-plugin",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "6-move ODI-based investment thesis engine for Claude Code. Takes a C-suite role and industry segment, produces a defensible Go / Conditional Go / No-Go recommendation.",
   "bin": {
     "disruption-cascade-plugin": "./bin/install.js"
